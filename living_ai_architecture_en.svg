@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1060" viewBox="0 0 1600 1060">
+  <defs>
+    <style>
+      .t-title { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 31px; font-weight: 700; fill: #18202C; }
+      .t-sub   { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 14.5px; fill: #526071; }
+      .t-zone  { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.0px; }
+      .t-h     { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 18px; font-weight: 700; fill: #18202C; }
+      .t-hs    { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 15px; font-weight: 700; fill: #18202C; }
+      .t-hw    { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 15px; font-weight: 700; fill: #FFFFFF; }
+      .t-b     { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 13.5px; fill: #334155; }
+      .t-bs    { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 12px; fill: #475569; }
+      .t-lbl   { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 12px; font-weight: 600; fill: #334155; }
+      .t-lbl-w { font-family: "Liberation Sans", "DejaVu Sans", sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .t-mono  { font-family: "Liberation Mono", "DejaVu Sans Mono", monospace; font-size: 12px; fill: #475569; }
+    </style>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ECE7DE" stroke-width="1"/>
+    </pattern>
+
+    <filter id="sh" x="-8%" y="-8%" width="116%" height="120%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1E293B" flood-opacity="0.07"/>
+    </filter>
+
+    <marker id="ar-slate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#475569"/>
+    </marker>
+    <marker id="ar-blue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#2563EB"/>
+    </marker>
+    <marker id="ar-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#B45309"/>
+    </marker>
+    <marker id="ar-teal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#0F766E"/>
+    </marker>
+    <marker id="ar-violet" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#6D28D9"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="1060" fill="#FAF7F2"/>
+  <rect width="1600" height="1060" fill="url(#grid)" opacity="0.65"/>
+
+  <!-- Top accent bar -->
+  <rect x="0" y="0" width="1600" height="6" fill="#1E293B"/>
+
+  <!-- Header -->
+  <text x="64" y="64" class="t-title">Living AI Architecture: Dual Memory &amp; Sleep Consolidation</text>
+  <text x="64" y="92" class="t-sub">Two decoupled models: a frozen frontier teacher (curator / "hippocampus") and a plastic personal student + clean archive &amp; git-like checkpoints</text>
+  <rect x="1312" y="42" width="224" height="40" rx="20" fill="#1E293B"/>
+  <text x="1424" y="67" text-anchor="middle" class="t-lbl-w" style="font-size:12.5px; letter-spacing:0.7px;">ARCHITECTURE · v1.0</text>
+
+  <!-- ==================== ZONE 1: DAY ==================== -->
+  <rect x="64" y="122" width="1472" height="236" rx="18" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.8"/>
+  <rect x="86" y="109" width="290" height="26" rx="6" fill="#1D4ED8"/>
+  <text x="231" y="127" text-anchor="middle" class="t-zone" fill="#FFFFFF">DAY · FAST LOOP (AWAKE)</text>
+  <text x="1512" y="148" text-anchor="end" class="t-bs" fill="#1E40AF">student weights stay frozen — new experience accumulates in context</text>
+
+  <!-- Box: User -->
+  <rect x="104" y="176" width="270" height="142" rx="14" fill="#FFFFFF" stroke="#93C5FD" stroke-width="2" filter="url(#sh)"/>
+  <rect x="104" y="176" width="270" height="34" rx="14" fill="#DBEAFE"/>
+  <rect x="104" y="196" width="270" height="14" fill="#DBEAFE"/>
+  <text x="239" y="199" text-anchor="middle" class="t-hs" fill="#1E3A8A">1. User</text>
+  <text x="124" y="238" class="t-b">• live conversation &amp; reactions</text>
+  <text x="124" y="262" class="t-b">• corrections, taste, pet peeves</text>
+  <text x="124" y="286" class="t-b">• ground-truth "hit / miss"</text>
+  <text x="136" y="306" class="t-b">signal for curation</text>
+
+  <!-- Box: Short-term Context -->
+  <rect x="520" y="176" width="380" height="142" rx="14" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2.2" filter="url(#sh)"/>
+  <rect x="520" y="176" width="380" height="34" rx="14" fill="#2563EB"/>
+  <rect x="520" y="196" width="380" height="14" fill="#2563EB"/>
+  <text x="710" y="199" text-anchor="middle" class="t-hw">2. Fast Buffer (Context / RAM)</text>
+  <text x="542" y="238" class="t-b">• holds active dialogue losslessly</text>
+  <text x="542" y="262" class="t-b">• instant, cheap, and fully reversible</text>
+  <text x="542" y="286" class="t-b">• accumulates raw events until threshold</text>
+  <rect x="542" y="298" width="232" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="542" y="298" width="184" height="8" rx="4" fill="#2563EB"/>
+  <text x="784" y="306" class="t-mono">~80%</text>
+
+  <!-- Box: Student (active) -->
+  <rect x="1050" y="176" width="446" height="142" rx="14" fill="#FFFFFF" stroke="#6D28D9" stroke-width="2.2" filter="url(#sh)"/>
+  <rect x="1050" y="176" width="446" height="34" rx="14" fill="#6D28D9"/>
+  <rect x="1050" y="196" width="446" height="14" fill="#6D28D9"/>
+  <text x="1273" y="199" text-anchor="middle" class="t-hw">3. Student Model (Active Weights vN)</text>
+  <text x="1072" y="238" class="t-b">• standalone personal model (not an adapter on teacher)</text>
+  <text x="1072" y="262" class="t-b">• doesn't need to outsmart teacher — just adapt to user</text>
+  <text x="1072" y="286" class="t-b">• habits &amp; tone live in weights, not in a cheat-sheet</text>
+  <text x="1072" y="306" class="t-bs" fill="#5B21B6">runs locally / home server / private cloud</text>
+
+  <!-- Arrows in Zone 1 -->
+  <line x1="374" y1="226" x2="514" y2="226" stroke="#2563EB" stroke-width="2.4" marker-end="url(#ar-blue)"/>
+  <text x="444" y="216" text-anchor="middle" class="t-lbl">messages</text>
+
+  <line x1="900" y1="226" x2="1044" y2="226" stroke="#6D28D9" stroke-width="2.4" marker-end="url(#ar-violet)"/>
+  <text x="972" y="216" text-anchor="middle" class="t-lbl">prompt + context</text>
+
+  <path d="M 1050 282 L 906 282" stroke="#6D28D9" stroke-width="2" stroke-dasharray="6,4" fill="none" marker-end="url(#ar-violet)"/>
+  <text x="975" y="273" text-anchor="middle" class="t-bs" fill="#5B21B6">reply</text>
+
+  <path d="M 520 282 L 380 282" stroke="#2563EB" stroke-width="2" stroke-dasharray="6,4" fill="none" marker-end="url(#ar-blue)"/>
+  <text x="447" y="273" text-anchor="middle" class="t-bs" fill="#1E40AF">chat output</text>
+
+  <!-- ==================== TRIGGER PILL BETWEEN ZONE 1 & 2 ==================== -->
+  <line x1="710" y1="318" x2="710" y2="373" stroke="#B45309" stroke-width="2.8" marker-end="url(#ar-amber)"/>
+  <rect x="470" y="378" width="480" height="44" rx="22" fill="#FEF3C7" stroke="#D97706" stroke-width="2.2" filter="url(#sh)"/>
+  <text x="710" y="405" text-anchor="middle" class="t-lbl" style="font-size:13px; fill:#92400E;">SLEEP TRIGGER: context full / idle night / manual consolidate</text>
+
+  <!-- External Upgrade pill pointing to Teacher -->
+  <rect x="64" y="378" width="340" height="44" rx="12" fill="#CCFBF1" stroke="#0F766E" stroke-width="1.8" stroke-dasharray="5,4"/>
+  <text x="234" y="397" text-anchor="middle" class="t-lbl" style="fill:#115E59;">Frontier Model Upgrades</text>
+  <text x="234" y="413" text-anchor="middle" class="t-bs" style="fill:#0F766E;">swap teacher anytime with zero weight conflict</text>
+  <path d="M 80 422 L 80 572 Q 80 584 92 584 L 98 584" fill="none" stroke="#0F766E" stroke-width="2.4" marker-end="url(#ar-teal)"/>
+
+  <!-- ==================== ZONE 2: NIGHT (SLEEP) ==================== -->
+  <rect x="64" y="446" width="1472" height="270" rx="18" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.8"/>
+  <rect x="104" y="433" width="366" height="26" rx="6" fill="#B45309"/>
+  <text x="287" y="451" text-anchor="middle" class="t-zone" fill="#FFFFFF">NIGHT · SLEEP CONSOLIDATION (BACKGROUND)</text>
+  <text x="1512" y="472" text-anchor="end" class="t-bs" fill="#92400E">runs on a background copy — weights swap cleanly on wake</text>
+
+  <!-- Trigger to Teacher -->
+  <path d="M 556 422 L 556 456 Q 556 468 544 468 L 434 468 Q 422 468 422 480" fill="none" stroke="#B45309" stroke-width="2.4" marker-end="url(#ar-amber)"/>
+  <text x="566" y="464" text-anchor="start" class="t-bs" style="fill:#92400E; font-weight:700;">raw dialogue log</text>
+
+  <!-- Box: Teacher (Hippocampus) -->
+  <rect x="104" y="486" width="374" height="196" rx="14" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.2" filter="url(#sh)"/>
+  <rect x="104" y="486" width="374" height="34" rx="14" fill="#0F766E"/>
+  <rect x="104" y="506" width="374" height="14" fill="#0F766E"/>
+  <text x="291" y="509" text-anchor="middle" class="t-hw">4. Teacher Curator ("Hippocampus")</text>
+  <text x="124" y="546" class="t-b">• separate, stronger frozen frontier model</text>
+  <text x="124" y="570" class="t-b">• strips noise, typos, and filler banter</text>
+  <text x="124" y="594" class="t-b">• filters out student hallucinations</text>
+  <text x="124" y="618" class="t-b">• structures episodes into two streams:</text>
+  <rect x="124" y="632" width="154" height="34" rx="7" fill="#CCFBF1" stroke="#5EEAD4"/>
+  <text x="201" y="654" text-anchor="middle" class="t-bs" style="font-weight:700; fill:#115E59;">facts &amp; decisions</text>
+  <rect x="288" y="632" width="172" height="34" rx="7" fill="#CCFBF1" stroke="#5EEAD4"/>
+  <text x="374" y="654" text-anchor="middle" class="t-bs" style="font-weight:700; fill:#115E59;">style → reaction pairs</text>
+
+  <!-- Box: Clean Archive -->
+  <rect x="558" y="486" width="384" height="196" rx="14" fill="#FFFFFF" stroke="#475569" stroke-width="2.2" filter="url(#sh)"/>
+  <rect x="558" y="486" width="384" height="34" rx="14" fill="#334155"/>
+  <rect x="558" y="506" width="384" height="14" fill="#334155"/>
+  <text x="750" y="509" text-anchor="middle" class="t-hw">5. Clean Experience Archive (Dataset)</text>
+  <text x="580" y="546" class="t-b">• the true long-term asset (model-agnostic)</text>
+  <text x="580" y="570" class="t-b">• append-only log indexed by date / ID:</text>
+  <text x="592" y="594" class="t-mono">ep_041: fact / user preference</text>
+  <text x="592" y="614" class="t-mono">ep_042: prompt → liked / rejected</text>
+  <text x="592" y="634" class="t-mono">ep_043: tone fix / hard boundary</text>
+  <text x="580" y="662" class="t-bs" fill="#334155">survives full student model replacements</text>
+
+  <!-- Box: Offline Training / Replay -->
+  <rect x="1024" y="486" width="472" height="196" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2.2" filter="url(#sh)"/>
+  <rect x="1024" y="486" width="472" height="34" rx="14" fill="#D97706"/>
+  <rect x="1024" y="506" width="472" height="14" fill="#D97706"/>
+  <text x="1260" y="509" text-anchor="middle" class="t-hw">6. Sleep Fine-Tuning (Replay → vN+1)</text>
+  <text x="1046" y="546" class="t-b">• loads current student weights (or a checkpoint)</text>
+  <text x="1046" y="570" class="t-b">• mixes new episodes with old anchors (replay)</text>
+  <text x="1058" y="590" class="t-b">to prevent catastrophic forgetting &amp; collapse</text>
+  <text x="1046" y="616" class="t-b">• runs offline while user is idle or asleep</text>
+  <rect x="1046" y="632" width="428" height="34" rx="7" fill="#FEF3C7" stroke="#FBBF24"/>
+  <text x="1260" y="654" text-anchor="middle" class="t-lbl" style="fill:#92400E;">output: fresh weights vN+1 + clear context buffer</text>
+
+  <!-- Arrows in Zone 2 -->
+  <line x1="478" y1="584" x2="552" y2="584" stroke="#0F766E" stroke-width="2.4" marker-end="url(#ar-teal)"/>
+  <text x="515" y="567" text-anchor="middle" class="t-bs" fill="#115E59">curated</text>
+  <text x="515" y="579" text-anchor="middle" class="t-bs" fill="#115E59">records</text>
+
+  <line x1="942" y1="584" x2="1018" y2="584" stroke="#B45309" stroke-width="2.4" marker-end="url(#ar-amber)"/>
+  <text x="980" y="567" text-anchor="middle" class="t-bs" fill="#92400E">new batch</text>
+  <text x="980" y="579" text-anchor="middle" class="t-bs" fill="#92400E">+ replay</text>
+
+  <!-- Return arrow: vN+1 swaps into Active Student (Zone 1) -->
+  <path d="M 1496 584 L 1518 584 Q 1528 584 1528 572 L 1528 247 Q 1528 235 1516 235 L 1502 235" fill="none" stroke="#6D28D9" stroke-width="2.6" marker-end="url(#ar-violet)"/>
+  <rect x="1484" y="376" width="88" height="44" rx="8" fill="#6D28D9"/>
+  <text x="1528" y="395" text-anchor="middle" class="t-lbl-w" style="font-size:11px;">swap on</text>
+  <text x="1528" y="410" text-anchor="middle" class="t-lbl-w" style="font-size:11px;">wake vN+1</text>
+
+  <!-- ==================== ZONE 3: CHECKPOINTS & OPS ==================== -->
+  <rect x="64" y="756" width="1472" height="240" rx="18" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.8"/>
+  <rect x="86" y="743" width="388" height="26" rx="6" fill="#334155"/>
+  <text x="280" y="761" text-anchor="middle" class="t-zone" fill="#FFFFFF">CHECKPOINTS, PRIVACY &amp; MIGRATION</text>
+
+  <!-- Checkpoint timeline bar -->
+  <rect x="104" y="786" width="1392" height="70" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="128" y="822" class="t-lbl" style="font-size:13px; fill:#1E293B;">Weight snapshots (git):</text>
+  <line x1="330" y1="817" x2="1220" y2="817" stroke="#94A3B8" stroke-width="3"/>
+
+  <circle cx="360" cy="817" r="14" fill="#64748B"/><text x="360" y="821" text-anchor="middle" class="t-lbl-w" style="font-size:11px;">v0</text>
+  <text x="360" y="847" text-anchor="middle" class="t-bs" style="font-size:10.5px;">base model</text>
+
+  <circle cx="570" cy="817" r="14" fill="#475569"/><text x="570" y="821" text-anchor="middle" class="t-lbl-w" style="font-size:11px;">v1</text>
+  <text x="570" y="847" text-anchor="middle" class="t-bs" style="font-size:10.5px;">week 1</text>
+
+  <circle cx="780" cy="817" r="14" fill="#475569"/><text x="780" y="821" text-anchor="middle" class="t-lbl-w" style="font-size:11px;">v2</text>
+  <text x="780" y="847" text-anchor="middle" class="t-bs" style="font-size:10.5px;">snapshot</text>
+
+  <circle cx="990" cy="817" r="14" fill="#B45309"/><text x="990" y="821" text-anchor="middle" class="t-lbl-w" style="font-size:11px;">v3</text>
+  <text x="990" y="847" text-anchor="middle" class="t-bs" style="font-size:10.5px;">pre-error</text>
+
+  <circle cx="1200" cy="817" r="16" fill="#6D28D9"/><text x="1200" y="821" text-anchor="middle" class="t-lbl-w" style="font-size:11px;">vN</text>
+  <text x="1200" y="847" text-anchor="middle" class="t-bs" style="font-size:10.5px; fill:#5B21B6; font-weight:700;">active</text>
+
+  <text x="1256" y="814" class="t-bs" style="font-weight:700;">+ sparse snapshots &amp; deltas</text>
+  <text x="1256" y="830" class="t-bs">(keeps disk footprint small)</text>
+
+  <!-- Vertical feed arrow from Training box to vN checkpoint -->
+  <line x1="1200" y1="682" x2="1200" y2="781" stroke="#475569" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#ar-slate)"/>
+  <rect x="1208" y="724" width="188" height="20" rx="5" fill="#FAF7F2"/>
+  <text x="1214" y="738" class="t-bs">save snapshot after sleep</text>
+
+  <!-- 3 Operational Cards -->
+  <!-- Card A: Full deletion -->
+  <rect x="104" y="872" width="444" height="106" rx="12" fill="#FFF1F2" stroke="#FDA4AF" stroke-width="1.8"/>
+  <text x="126" y="900" class="t-hs" fill="#9F1239">A. Full Wipe (Privacy / GDPR)</text>
+  <text x="126" y="926" class="t-b">• delete personal student weights (<tspan font-family="Liberation Mono, monospace" font-size="12.5">rm -rf</tspan>)</text>
+  <text x="126" y="948" class="t-b">• purge experience archive &amp; checkpoints</text>
+  <text x="126" y="968" class="t-bs" fill="#9F1239">→ hand back clean base model v0 instantly</text>
+
+  <!-- Card B: Partial rollback -->
+  <rect x="578" y="872" width="444" height="106" rx="12" fill="#FFFBEB" stroke="#FCD34D" stroke-width="1.8"/>
+  <text x="600" y="900" class="t-hs" fill="#92400E">B. Partial Forget / Persona Rollback</text>
+  <text x="600" y="926" class="t-b">• load checkpoint saved BEFORE the unwanted chat</text>
+  <text x="600" y="948" class="t-b">• drop target episodes from the clean archive</text>
+  <text x="600" y="968" class="t-bs" fill="#92400E">→ replay forward on the pruned history</text>
+
+  <!-- Card C: Student migration -->
+  <rect x="1052" y="872" width="444" height="106" rx="12" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.8"/>
+  <text x="1074" y="900" class="t-hs" fill="#5B21B6">C. Student Model Upgrade (Migration)</text>
+  <text x="1074" y="926" class="t-b">• older student falls behind newer base models</text>
+  <text x="1074" y="948" class="t-b">• spin up a fresh next-gen base student</text>
+  <text x="1074" y="968" class="t-bs" fill="#5B21B6">→ replay the full archive — persona carries over</text>
+
+  <!-- Footer -->
+  <text x="64" y="1026" class="t-bs" fill="#64748B">Summary: fast context (day) + teacher curator ("hippocampus") + sleep replay (night) + versioned archive &amp; checkpoints (control &amp; longevity).</text>
+  <text x="1536" y="1026" text-anchor="end" class="t-mono">living_ai_architecture_en.svg</text>
+</svg>
